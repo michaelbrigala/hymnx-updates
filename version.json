@@ -1,0 +1,13 @@
+{
+  "version": "1.2.0",
+  "minimumVersion": "1.0.0",
+  "forceUpdate": false,
+  "releaseDate": "2026-06-13",
+  "releaseNotes": [
+    "Added Motion Graphics Builder",
+    "Added Lower Third Designer",
+    "Improved Media Playback"
+  ],
+  "downloadUrl": "https://github.com/michaelbrigala/hymnx/releases/download/v1.2.0/hymnx-update-1.2.0.zip",
+  "checksum": "B6D8F5553C18020D37B545A079E696544FC0983B81113C89C95A48A2800C7BA8"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "minimumVersion": "1.0.0",
+  "forceUpdate": false,
+  "releaseDate": "2026-06-22",
+  "releaseNotes": [
+    "Beta: Testing new features"
+  ],
+  "downloadUrl": "https://github.com/michaelbrigala/hymnx/releases/download/v1.2.0-beta/hymnx-update-1.2.0-beta.zip",
+  "checksum": "REPLACE_WITH_SHA256_OF_BETA_ZIP"
+}
